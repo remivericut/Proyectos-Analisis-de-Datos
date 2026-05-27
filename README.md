@@ -8,6 +8,8 @@ Repositorio de proyectos de análisis de datos implementados en Microsoft Power 
 
 **Archivo:** `Itla Compras.pbix`
 
+![Itla Compras](screenshots/Itla%20Compras.png)
+
 Dashboard de análisis de compras del ITLA (Instituto Tecnológico de las Américas). Visualiza el comportamiento de gastos institucionales por mes, proveedor y modalidad de compra.
 
 **Datos analizados:**
@@ -23,6 +25,8 @@ Dashboard de análisis de compras del ITLA (Instituto Tecnológico de las Améri
 ## 2. Netflix
 
 **Archivo:** `Netflix.pbix`
+
+![Netflix](screenshots/Netflix.png)
 
 Análisis del catálogo de contenido de Netflix. Explora películas y series por tipo, año de estreno, país de origen y clasificación.
 
@@ -40,6 +44,8 @@ Análisis del catálogo de contenido de Netflix. Explora películas y series por
 
 **Archivo:** `ciberseguridad.pbix`
 
+![Ciberseguridad](screenshots/ciberseguridad.png)
+
 Dashboard de incidentes de ciberseguridad con análisis de tendencias anuales y pérdidas económicas asociadas.
 
 **Datos analizados:**
@@ -54,6 +60,8 @@ Dashboard de incidentes de ciberseguridad con análisis de tendencias anuales y 
 ## 4. Crunchyroll
 
 **Archivo:** `crunchyroll.pbix`
+
+![Crunchyroll](screenshots/crunchyroll.png)
 
 Análisis del catálogo de anime de Crunchyroll. Explora géneros, puntuaciones, popularidad y temporadas de series anime.
 
@@ -73,6 +81,8 @@ Análisis del catálogo de anime de Crunchyroll. Explora géneros, puntuaciones,
 
 **Archivo:** `inespre compras.pbix`
 
+![Inespre Compras](screenshots/inespre%20compras.png)
+
 Dashboard de análisis de compras y licitaciones de INESPRE (Instituto de Estabilización de Precios). Monitorea proveedores, montos y tipos de compra.
 
 **Datos analizados:**
@@ -90,6 +100,8 @@ Dashboard de análisis de compras y licitaciones de INESPRE (Instituto de Estabi
 
 **Archivo:** `pacientes.pbix`
 
+![Pacientes](screenshots/pacientes.png)
+
 Dashboard de estadísticas de pacientes asistidos en el Hospital Nacional (HTNAL) del 2017 al junio 2025. Analiza prevalencia de traumas y distribución por tipo y período.
 
 **Datos analizados:**
@@ -106,6 +118,8 @@ Dashboard de estadísticas de pacientes asistidos en el Hospital Nacional (HTNAL
 
 **Archivo:** `propiedades real.pbix`
 
+![Propiedades Real](screenshots/propiedades%20real.png)
+
 Análisis de mercado inmobiliario en la zona de Naco. Visualiza propiedades por tipo, precio, área, habitaciones y baños.
 
 **Datos analizados:**
@@ -121,6 +135,8 @@ Análisis de mercado inmobiliario en la zona de Naco. Visualiza propiedades por 
 ## 8. Sales (Ventas)
 
 **Archivo:** `sales.pbix`
+
+![Sales](screenshots/sales.png)
 
 Dashboard de análisis de ventas comerciales. Monitora unidades vendidas, transacciones, costos, márgenes y ganancias por región, canal y categoría de producto.
 
