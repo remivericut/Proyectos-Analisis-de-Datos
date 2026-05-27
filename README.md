@@ -40,24 +40,7 @@ Análisis del catálogo de contenido de Netflix. Explora películas y series por
 
 ---
 
-## 3. Ciberseguridad
-
-**Archivo:** `ciberseguridad.pbix`
-
-![Ciberseguridad](screenshots/ciberseguridad.png)
-
-Dashboard de incidentes de ciberseguridad con análisis de tendencias anuales y pérdidas económicas asociadas.
-
-**Datos analizados:**
-- Total de incidentes por año
-- Pérdidas económicas en USD
-- KPIs de seguridad personalizados (HTML)
-
-**Gráficos:** Gráfico de líneas dual-axis (incidentes vs pérdidas), visualización HTML personalizada para KPIs de ciberseguridad.
-
----
-
-## 4. Crunchyroll
+## 3. Crunchyroll
 
 **Archivo:** `crunchyroll.pbix`
 
@@ -77,7 +60,7 @@ Análisis del catálogo de anime de Crunchyroll. Explora géneros, puntuaciones,
 
 ---
 
-## 5. Inespre Compras
+## 4. Inespre Compras
 
 **Archivo:** `inespre compras.pbix`
 
@@ -96,7 +79,7 @@ Dashboard de análisis de compras y licitaciones de INESPRE (Instituto de Estabi
 
 ---
 
-## 6. Pacientes
+## 5. Pacientes
 
 **Archivo:** `pacientes.pbix`
 
@@ -114,7 +97,7 @@ Dashboard de estadísticas de pacientes asistidos en el Hospital Nacional (HTNAL
 
 ---
 
-## 7. Propiedades Real (Naco)
+## 6. Propiedades Real (Naco)
 
 **Archivo:** `propiedades real.pbix`
 
@@ -132,7 +115,7 @@ Análisis de mercado inmobiliario en la zona de Naco. Visualiza propiedades por 
 
 ---
 
-## 8. Sales (Ventas)
+## 7. Sales (Ventas)
 
 **Archivo:** `sales.pbix`
 
